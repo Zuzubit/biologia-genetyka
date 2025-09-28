@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>DNA, RNA i Kod Genetyczny – Projekt Biologiczny</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+<header>
+  <h1>Projekt z Biologii – DNA, RNA i Kod Genetyczny</h1>
+</header>
+
+<section>
+  <h2>🧬 Czym jest DNA?</h2>
+  <p>DNA to cząsteczka zawierająca informacje genetyczne niezbędne do życia.</p>
+  <div class="image-placeholder">[TUTAJ WSTAW OBRAZEK DNA]</div>
+</section>
+
+<section>
+  <h2>🧪 Czym jest RNA?</h2>
+  <p>RNA bierze udział w syntezie białek, przenosząc informacje z DNA.</p>
+  <div class="image-placeholder">[TUTAJ WSTAW OBRAZEK RNA]</div>
+</section>
+
+<section>
+  <h2>🧫 Kod genetyczny</h2>
+  <p>Kod genetyczny to zestaw zasad tłumaczących sekwencje nukleotydów na aminokwasy.</p>
+  <div class="image-placeholder">[TUTAJ WSTAW OBRAZEK TABELI KODU GENETYCZNEGO]</div>
+</section>
+
+<section>
+  <h2>🧬 Kalkulator dziedziczenia cech</h2>
+  <p>Wybierz cechy obojga rodziców:</p>
+  <form onsubmit="event.preventDefault(); calculateChildTraits();">
+    <h3>Rodzic 1</h3>
+    <select id="parent1-eye"><option value="brązowe">Brązowe</option><option value="niebieskie">Niebieskie</option><option value="zielone">Zielone</option></select>
+    <select id="parent1-hair"><option value="ciemne">Ciemne</option><option value="jasne">Jasne</option><option value="rude">Rude</option></select>
+    <select id="parent1-skin"><option value="ciemna">Ciemna</option><option value="średnia">Średnia</option><option value="jasna">Jasna</option></select>
+
+    <h3>Rodzic 2</h3>
+    <select id="parent2-eye"><option value="brązowe">Brązowe</option><option value="niebieskie">Niebieskie</option><option value="zielone">Zielone</option></select>
+    <select id="parent2-hair"><option value="ciemne">Ciemne</option><option value="jasne">Jasne</option><option value="rude">Rude</option></select>
+    <select id="parent2-skin"><option value="ciemna">Ciemna</option><option value="średnia">Średnia</option><option value="jasna">Jasna</option></select>
+
+    <br><br>
+    <button type="submit">Oblicz cechy dziecka</button>
+  </form>
+  <div id="result"></div>
+  <div class="image-placeholder">[TUTAJ WSTAW OBRAZKI DZIECI Z RÓŻNYMI CECHAMI]</div>
+</section>
+
+<footer>
+  <p>Projekt wykonany przez: [Twoje imię i nazwisko, klasa]</p>
+</footer>
+</body>
+</html>
