@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
   <title>DNA, RNA i Kod Genetyczny – Projekt Biologiczny</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
   <script src="{{ url_for('static', filename='script.js') }}" defer></script>
 </head>
 <body>
@@ -13,20 +13,24 @@
 
 <section>
   <h2>🧬 Czym jest DNA?</h2>
-  <p>DNA to cząsteczka zawierająca informacje genetyczne niezbędne do życia.</p>
-  <div class="image-placeholder">[TUTAJ WSTAW OBRAZEK DNA]</div>
+  <p><!-- Cząsteczka DNA składa się z dwóch rownoległych i skręconych wokół wspólnej osi łańcuchów tworząc przy tym podwójną helisę. Leżące na niej naprzeciwko siebie zasady azotowe łączą się ze sobą zgodnie z zasadą komplementarności (A)adenina - (T)tymina i (C)cytozyna - (G)guanina. Funkcje DNA: jest materiałem genetycznym wszystkich organizmów i niektórych wirusów. Odcinki DNA zawierają informacje potrzebny przy synetzie białek i RNA. Odpowiada za dziedziczenie cech. Proces powielający cząsteczki DNa nazywany jest replikacja DNA.--></p>
+  <img src="{{ url_for('static', filename='images/dna.png') }}" alt="Obrazek DNA" class="image-placeholder">
+</div>
 </section>
 
 <section>
   <h2>🧪 Czym jest RNA?</h2>
-  <p>RNA bierze udział w syntezie białek, przenosząc informacje z DNA.</p>
-  <div class="image-placeholder">[TUTAJ WSTAW OBRAZEK RNA]</div>
+  <p><!-- Podobnie jak DNA zbudowane jest z nukleoutydów. CZąsteczka RNA jest jednoniciowa, choć w niektórych miejscach tworzy fragmenty dwuniciowe połączone wiązaniami wodorowymi. Budowa RNA (A)adenina - (U)uracyl i (C)cytozyna - (G)guanina. --></p>
+  <div>
+  <img src="{{ url_for('static', filename='images/rna.png') }}" alt="Obrazek RNA" class="image-placeholder">
+</div>
 </section>
 
 <section>
   <h2>🧫 Kod genetyczny</h2>
-  <p>Kod genetyczny to zestaw zasad tłumaczących sekwencje nukleotydów na aminokwasy.</p>
-  <div class="image-placeholder">[TUTAJ WSTAW OBRAZEK TABELI KODU GENETYCZNEGO]</div>
+  <p><!-- Jest to sposób zapisu informacji o budowie białek w sekwencji kwasów nukleinowych (DNA lub mRNA). Składa się on z kodonów, ktore koduja poszczególne aminokwasy tworzące białka. Kodony składają się z trzech kolejnych nukleotydów, dlatego mówimy, że KOD GENETYCZNY JEST TRÓJKOWY. --></p>
+  <img src="{{ url_for('static', filename='images/cechy.png') }}" alt="Obrazek Dziedziczenie cech" class="image-placeholder">
+</div>
 </section>
 
 <section>
@@ -34,20 +38,44 @@
   <p>Wybierz cechy obojga rodziców:</p>
   <form onsubmit="event.preventDefault(); calculateChildTraits();">
     <h3>Rodzic 1</h3>
-    <select id="parent1-eye"><option value="brązowe">Brązowe</option><option value="niebieskie">Niebieskie</option><option value="zielone">Zielone</option></select>
-    <select id="parent1-hair"><option value="ciemne">Ciemne</option><option value="jasne">Jasne</option><option value="rude">Rude</option></select>
-    <select id="parent1-skin"><option value="ciemna">Ciemna</option><option value="średnia">Średnia</option><option value="jasna">Jasna</option></select>
+    <select id="parent1-eye">
+      <option value="brazowe">Brązowe</option>
+      <option value="niebieskie">Niebieskie</option>
+      <option value="zielone">Zielone</option>
+    </select>
+    <select id="parent1-hair">
+      <option value="ciemne">Ciemne</option>
+      <option value="blond">Blond</option>
+      <option value="rude">Rude</option>
+    </select>
+    <select id="parent1-skin">
+      <option value="ciemna">Ciemna</option>
+      <option value="srednia">Średnia</option>
+      <option value="jasna">Jasna</option>
+    </select>
 
     <h3>Rodzic 2</h3>
-    <select id="parent2-eye"><option value="brązowe">Brązowe</option><option value="niebieskie">Niebieskie</option><option value="zielone">Zielone</option></select>
-    <select id="parent2-hair"><option value="ciemne">Ciemne</option><option value="jasne">Jasne</option><option value="rude">Rude</option></select>
-    <select id="parent2-skin"><option value="ciemna">Ciemna</option><option value="średnia">Średnia</option><option value="jasna">Jasna</option></select>
+    <select id="parent2-eye">
+      <option value="brazowe">Brązowe</option>
+      <option value="niebieskie">Niebieskie</option>
+      <option value="zielone">Zielone</option>
+    </select>
+    <select id="parent2-hair">
+      <option value="ciemne">Ciemne</option>
+      <option value="blond">Blond</option>
+      <option value="rude">Rude</option>
+    </select>
+    <select id="parent2-skin">
+      <option value="ciemna">Ciemna</option>
+      <option value="srednia">Średnia</option>
+      <option value="jasna">Jasna</option>
+    </select>
 
-    <br><br>
+    <br /><br />
     <button type="submit">Oblicz cechy dziecka</button>
   </form>
   <div id="result"></div>
-  <div class="image-placeholder">[TUTAJ WSTAW OBRAZKI DZIECI Z RÓŻNYMI CECHAMI]</div>
+  <div id="child-image"></div>
 </section>
 
 <footer>
